@@ -1,0 +1,14 @@
+:root {
+  --ink: var(--brand-forest);
+  --paper: var(--brand-white);
+  --action: var(--brand-mint);
+  --accent: var(--brand-teal);
+  --muted: #496059;
+  --tint: #f2f7f3;
+  --line: #d6e4db;
+  --footer-muted: #bdd3c8;
+  --container: 1340px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-panel: 16px;
+}
