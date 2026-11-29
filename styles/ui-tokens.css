@@ -1,12 +1,13 @@
 :root {
-  --ink: var(--brand-forest);
-  --paper: var(--brand-white);
-  --action: var(--brand-mint);
-  --accent: var(--brand-teal);
-  --muted: #496059;
-  --tint: #f2f7f3;
-  --line: #d6e4db;
-  --footer-muted: #bdd3c8;
+  --brand: var(--brand-primary);
+  --ink: var(--brand-ink);
+  --paper: var(--brand-paper);
+  --action: var(--brand-gold);
+  --accent: var(--brand-primary);
+  --muted: #5a6b70;
+  --tint: #e8e9ea;
+  --line: #d3d7d8;
+  --footer-muted: #b7c5cb;
   --container: 1340px;
   --radius-control: 8px;
   --radius-card: 12px;
