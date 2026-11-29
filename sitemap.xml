@@ -156,4 +156,40 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://vitapureoem.com/zh/products/gummies.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://vitapureoem.com/products/gummies.html" />
   </url>
+  <url>
+    <loc>https://vitapureoem.com/insights/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vitapureoem.com/insights/index.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://vitapureoem.com/zh/insights/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vitapureoem.com/insights/index.html" />
+  </url>
+  <url>
+    <loc>https://vitapureoem.com/insights/gummy-format-trends.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vitapureoem.com/insights/gummy-format-trends.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://vitapureoem.com/zh/insights/gummy-format-trends.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vitapureoem.com/insights/gummy-format-trends.html" />
+  </url>
+  <url>
+    <loc>https://vitapureoem.com/insights/clean-label-supplements.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vitapureoem.com/insights/clean-label-supplements.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://vitapureoem.com/zh/insights/clean-label-supplements.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vitapureoem.com/insights/clean-label-supplements.html" />
+  </url>
+  <url>
+    <loc>https://vitapureoem.com/insights/probiotics-market.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vitapureoem.com/insights/probiotics-market.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://vitapureoem.com/zh/insights/probiotics-market.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vitapureoem.com/insights/probiotics-market.html" />
+  </url>
+  <url>
+    <loc>https://vitapureoem.com/insights/us-supplement-regulation-fda-dshea.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vitapureoem.com/insights/us-supplement-regulation-fda-dshea.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://vitapureoem.com/zh/insights/us-supplement-regulation-fda-dshea.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vitapureoem.com/insights/us-supplement-regulation-fda-dshea.html" />
+  </url>
+  <url>
+    <loc>https://vitapureoem.com/insights/cross-border-supplements-china.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://vitapureoem.com/insights/cross-border-supplements-china.html" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://vitapureoem.com/zh/insights/cross-border-supplements-china.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://vitapureoem.com/insights/cross-border-supplements-china.html" />
+  </url>
 </urlset>
