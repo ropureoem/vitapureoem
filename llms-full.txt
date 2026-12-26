@@ -50,12 +50,12 @@ gummies and mullein drops. Example formulas can be adjusted in flavour, pack for
 ## Certifications & documents
 
 - Food Production Licence — licensed food production categories, valid to 26 Sep 2028.
-- ISO 22000 — food safety management; latest validity on request.
-- BRCGS Issue 9 — food safety standard; latest validity on request.
-- HACCP — food safety hazard control; renewal in progress, latest validity on request.
-- FDA facility registration — U.S. food facility registration; renewal in progress,
-  registration documents on request.
-- FSMA — food safety requirements (BRCGS additional module); latest validity on request.
+- ISO 22000 — food safety management; valid to 2027-07-29.
+- BRCGS Issue 9 — food safety standard; valid to 2027-01-17.
+- HACCP (CQC) — food safety hazard control; valid to 2027-07-29.
+- FDA facility registration — U.S. food facility registration; valid to 2026-12-31,
+  registration documents and latest validity on request.
+- FSMA — food safety requirements (BRCGS additional module); valid to 2027-01-17.
 - Batch documents — an in-house certificate of analysis (COA) comes with every batch;
   third-party reports are available on request.
 - Details: https://vitapureoem.com/certification.html
@@ -72,8 +72,8 @@ gummies and mullein drops. Example formulas can be adjusted in flavour, pack for
 - What is the lead time? Confirmed per order — it depends on the formula, packaging and
   quantity, and is confirmed in the quotation before production is scheduled.
 - Which certificates does the facility hold? A Food Production Licence valid to 26 Sep 2028,
-  plus ISO 22000, BRCGS Issue 9, HACCP, FDA facility registration and FSMA as listed above.
-  HACCP and FDA facility registration are in renewal. Copies and latest validity on request.
+  plus ISO 22000, HACCP (CQC), BRCGS Issue 9, FSMA and FDA facility registration as listed above.
+  Copies and latest validity on request.
 - How do I pay? Payment terms are confirmed for each project, in the quotation. Tell us your
   preferred payment route when you ask for a quote.
 
@@ -91,6 +91,7 @@ gummies and mullein drops. Example formulas can be adjusted in flavour, pack for
 - [Home](https://vitapureoem.com/index.html)
 - [OEM / ODM process](https://vitapureoem.com/oem-odm.html)
 - [Certification](https://vitapureoem.com/certification.html)
+- [Privacy Policy](https://vitapureoem.com/privacy.html)
 - [About](https://vitapureoem.com/about.html)
 - [Get a Quote](https://vitapureoem.com/get-quote.html)
 - [Contact](https://vitapureoem.com/contact.html)
